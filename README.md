@@ -117,4 +117,4 @@ The project uses the Credit Card Approval Dataset containing applicant informati
 
 ## 👩‍💻 Developed By
 
-**Priya Naidu**
+**Priya Naidu, Md Faiza Tabassum**
