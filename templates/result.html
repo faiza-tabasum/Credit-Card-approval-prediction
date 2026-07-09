@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💳 Credit Card Approval Prediction</h1>
+
+    {% if prediction == "Credit Card Approved" %}
+
+        <h2 style="color:green;">✅ {{ prediction }}</h2>
+
+        <p class="subtitle">
+            Congratulations! The applicant is eligible for credit card approval.
+        </p>
+
+    {% else %}
+
+        <h2 style="color:red;">❌ {{ prediction }}</h2>
+
+        <p class="subtitle">
+            Sorry! The applicant is currently not eligible for credit card approval.
+        </p>
+
+    {% endif %}
+
+    <a href="/">
+        <button>Predict Another Applicant</button>
+    </a>
+
+</div>
+
+</body>
+</html>
